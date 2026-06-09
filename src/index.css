@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #eff6ff;
+  background:
+    radial-gradient(circle at top, rgba(139, 92, 246, 0.10), transparent 18%),
+    linear-gradient(180deg, #020617 0%, #0f172a 45%, #111827 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { min-height: 100%; }
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, p { margin-top: 0; }
+
+h1 {
+  color: #f8fafc;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.05;
+}
+
+h2 {
+  color: #f8fafc;
+  font-size: 1.2rem;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}

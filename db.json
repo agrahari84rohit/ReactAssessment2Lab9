@@ -1,0 +1,48 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Northstar Commerce",
+      "description": "A polished admin portal for an e-commerce storefront with product management, search, and AI-ready insights.",
+      "phone_number": "555-0100"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Aurora Roast",
+      "description": "Medium roast with caramel and citrus notes.",
+      "category": "Coffee",
+      "origin": "Columbia",
+      "price": 12.5,
+      "stock": 18
+    },
+    {
+      "id": 2,
+      "name": "Midnight Blend",
+      "description": "Dark roast with cocoa and toasted spice aromas.",
+      "category": "Coffee",
+      "origin": "Vietnam",
+      "price": 14.75,
+      "stock": 9
+    },
+    {
+      "id": 3,
+      "name": "Golden Bean",
+      "description": "Seasonal espresso roast with honeyed sweetness.",
+      "category": "Limited Edition",
+      "origin": "Brazil",
+      "price": 16.25,
+      "stock": 5
+    },
+    {
+      "id": 4,
+      "name": "Cloud Tea",
+      "description": "A floral green tea pairing for afternoon refreshment.",
+      "category": "Tea",
+      "origin": "Japan",
+      "price": 9.95,
+      "stock": 14
+    }
+  ]
+}
